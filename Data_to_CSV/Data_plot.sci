@@ -1,7 +1,7 @@
 clear;
 clc();
 
-filename = "/home/mariam/piezo_data.csv";
+filename = "/home/mariam/sensor_data.csv";
 
 old_num = 0;
 
